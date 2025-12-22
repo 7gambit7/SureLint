@@ -1,0 +1,3 @@
+[submodule "external/my_surelint"]
+	path = external/my_surelint
+	url = https://github.com/7gambit7/my_surelint
