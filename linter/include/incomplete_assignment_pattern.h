@@ -7,10 +7,9 @@
 // Именованный паттерн для структуры не покрывает все поля.
 class LintRuleIncompleteAssignmentPattern : public ILintRule {
 public:
-    void run(const UHDM::design* design) override;
-    std::string id() const override { return "INCOMPLETE_ASSIGNMENT_PATTERN"; }
+  void run(const UHDM::design *design) override;
+  std::string id() const override { return "INCOMPLETE_ASSIGNMENT_PATTERN"; }
 
 private:
-    void check(const UHDM::operation* pat,
-               const UHDM::typespec* ts);
+  void check(const UHDM::operation *pat, const UHDM::typespec *ts);
 };
